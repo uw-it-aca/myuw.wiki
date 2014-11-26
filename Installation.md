@@ -42,7 +42,7 @@ Step-by-step
 
     Modify at least the following settings in project/settings.py:
         INSTALLED_APPS
-        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw_mobile', 'handlebars_i18n', 'userservice', 'django_client_logger')
+        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw_mobile', 'userservice', 'django_client_logger')
 
         Add to your MIDDLEWARE_CLASSES:
 

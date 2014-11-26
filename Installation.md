@@ -1,0 +1,81 @@
+
+Prerequisites
+
+    A Python installation (2.5 or greater)
+    pip or easy_install
+    subversion
+
+Step-by-step
+
+    If you don't have it already, install virtualenv:
+
+    $ pip install virtualenv
+
+    if you don't have pip, you may be able to:
+
+    $ easy_install virtualenv
+
+     
+
+    Checkout the master of the myuw project:
+
+    $ git clone git@github.com:uw-it-aca/myuw.git
+
+    Turn myuw into a virtualenv:
+
+    $ virtualenv  myuw   
+
+    Activate your virtualenv:
+
+    cd myuw
+    source bin/activate
+
+    Install required Python packages with pip:
+
+    $ pip install -r requirements.txt
+
+    Create a django project in the myuw dir:
+
+    $ django-admin.py startproject project .
+
+    That '.' at the end is important!
+
+    Modify at least the following settings in project/settings.py:
+        INSTALLED_APPS
+        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw_mobile', 'handlebars_i18n', 'userservice', 'django_client_logger')
+
+        Add to your MIDDLEWARE_CLASSES:
+
+            'userservice.user.UserServiceMiddleware',
+
+
+        Add to TEMPLATE_CONTEXT_PROCESSORS (may not exist in current django versions, so entire list):
+
+            TEMPLATE_CONTEXT_PROCESSORS = (
+            'django.contrib.auth.context_processors.auth',
+            'django.core.context_processors.debug',
+            'django.core.context_processors.i18n',
+            'django.core.context_processors.media',
+            'django.core.context_processors.static',
+            'django.core.context_processors.tz',
+            'django.contrib.messages.context_processors.messages',
+            'django.core.context_processors.request',
+            'myuw_mobile.context_processors.has_less_compiled'
+            )
+
+    Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
+
+    url(r'^mobile/', include('myuw_mobile.urls')),
+    url(r'^i18n/', include('handlebars_i18n.urls')),
+
+    url(r'^support', include('userservice.urls')),
+
+    url(r'^restclients', include('restclients.urls')),
+
+    $ python manage.py syncdb
+    $ python manage.py migrate
+
+    You should now be able to run your development server:
+
+    $ python manage.py runserver 0.0.0.0:<your port>
+

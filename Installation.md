@@ -66,7 +66,6 @@ Step-by-step
     Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
     url(r'^mobile/', include('myuw_mobile.urls')),
-    url(r'^i18n/', include('handlebars_i18n.urls')),
 
     url(r'^support', include('userservice.urls')),
 

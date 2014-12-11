@@ -3,7 +3,7 @@ Prerequisites
 
     A Python installation (2.5 or greater)
     pip or easy_install
-    subversion
+    git
 
 Step-by-step
 

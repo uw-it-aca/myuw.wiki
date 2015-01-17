@@ -62,8 +62,10 @@ Step-by-step
             'django.core.context_processors.request',
             'myuw_mobile.context_processors.has_less_compiled'
             )
-
-    Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
+        Add: 
+           AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
+    
+Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
     url(r'^mobile/', include('myuw_mobile.urls')),
 

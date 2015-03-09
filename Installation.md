@@ -19,7 +19,7 @@ Step-by-step
 
     Checkout the master of the myuw project:
 
-    $ git clone git@github.com:uw-it-aca/myuw.git
+    $ git clone git@github.com:uw-it-aca/myuw.git OR https://github.com/uw-it-aca/myuw.git
 
     Turn myuw into a virtualenv:
 

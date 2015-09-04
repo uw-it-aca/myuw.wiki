@@ -67,11 +67,11 @@ Step-by-step
     
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
-    url(r'^', include('myuw.urls')),
 
     url(r'^support', include('userservice.urls')),
-
     url(r'^restclients', include('restclients.urls')),
+    url(r'^', include('myuw.urls')),
+
 
     $ python manage.py syncdb
     $ python manage.py migrate

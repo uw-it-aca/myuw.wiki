@@ -42,7 +42,7 @@ Step-by-step
 
     Modify at least the following settings in project/settings.py:
         INSTALLED_APPS
-        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw', 'userservice', 'django_client_logger')
+        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw', 'userservice', 'django_client_logger', 'supporttools')
 
         Add to your MIDDLEWARE_CLASSES:
 
@@ -64,12 +64,17 @@ Step-by-step
             )
         Add: 
            AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
+           USERSERVICE_ADMIN_GROUP = 'g'
+
+        Change TIME_ZONE to 'America/Los_Angeles'
     
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
 
-    url(r'^support', include('userservice.urls')),
+    url(r'^support', include('supporttools.urls')),
     url(r'^restclients', include('restclients.urls')),
+    url(r'^users', include('userservice.urls')),
+    url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
 
 

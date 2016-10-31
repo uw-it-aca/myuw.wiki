@@ -15,8 +15,14 @@
 ## Add in TEMPLATES context_processors:
 >               'django.template.context_processors.i18n',
 >               'django.template.context_processors.media',
+
+## 
 >               'django.template.context_processors.static',
 >               'django.template.context_processors.tz',
 >               'django.contrib.messages.context_processors.messages',
 >               'supporttools.context_processors.supportools_globals',
 >               'supporttools.context_processors.has_less_compiled'
+
+## Create DB:
+>    python manage.py migrate
+

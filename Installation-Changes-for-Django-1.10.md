@@ -1,16 +1,16 @@
 ## Add the following in the INSTALLED_APPS:
->    'compressor',
->    'templatetag_handlebars',
->    'restclients',
->    'django_mobileesp',
->    'supporttools',
->    'userservice',
->    'django_client_logger',
->    'myuw',
+>            'compressor',
+>            'templatetag_handlebars',
+>            'restclients',
+>            'django_mobileesp',
+>            'supporttools',
+>            'userservice',
+>            'django_client_logger',
+>            'myuw',
 
 ## Add in MIDDLEWARE:
->    'django_mobileesp.middleware.UserAgentDetectionMiddleware',
->    'userservice.user.UserServiceMiddleware',
+>            'django_mobileesp.middleware.UserAgentDetectionMiddleware',
+>            'userservice.user.UserServiceMiddleware',
 
 ## Add in TEMPLATES context_processors:
 >               'django.template.context_processors.i18n',
@@ -24,5 +24,5 @@
 >               'supporttools.context_processors.has_less_compiled'
 
 ## Create DB:
->    python manage.py migrate
+>               python manage.py migrate
 

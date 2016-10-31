@@ -24,3 +24,8 @@
 ## Create DB:
 >               python manage.py migrate
 
+## Add:
+>               MEDIA_URL = '/media/'
+>               MEDIA_ROOT = 'media/'
+>               STATIC_URL = '/static/'
+>               STATIC_ROOT = 'static/'

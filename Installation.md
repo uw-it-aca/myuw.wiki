@@ -73,9 +73,8 @@ Step-by-step
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
 
-    url(r'^support', include('supporttools.urls')),
+    url(r'^support', include('userservice.urls')),
     url(r'^restclients', include('restclients.urls')),
-    url(r'^users', include('userservice.urls')),
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
 

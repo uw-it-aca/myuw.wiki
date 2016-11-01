@@ -1,3 +1,5 @@
+Use the [original installation instructions](https://github.com/uw-it-aca/myuw/wiki/Installation) with the following changes: 
+
 ## settings.py
 ### Add the following in the INSTALLED_APPS:
 >            'compressor',

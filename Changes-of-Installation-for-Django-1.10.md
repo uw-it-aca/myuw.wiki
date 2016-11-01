@@ -22,7 +22,7 @@
 >               'supporttools.context_processors.supportools_globals',
 >               'supporttools.context_processors.has_less_compiled'
 
-## Add:
+### Add:
 >               MEDIA_URL = '/media/'
 >               MEDIA_ROOT = 'media/'
 >               STATIC_URL = '/static/'

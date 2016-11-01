@@ -1,4 +1,5 @@
-## Add the following in the INSTALLED_APPS:
+## settings.py
+### Add the following in the INSTALLED_APPS:
 >            'compressor',
 >            'templatetag_handlebars',
 >            'restclients',
@@ -8,11 +9,11 @@
 >            'django_client_logger',
 >            'myuw',
 
-## Add in MIDDLEWARE:
+### Add in MIDDLEWARE:
 >            'django_mobileesp.middleware.UserAgentDetectionMiddleware',
 >            'userservice.user.UserServiceMiddleware',
 
-## Add in TEMPLATES context_processors:
+### Add in TEMPLATES context_processors:
 >               'django.template.context_processors.i18n',
 >               'django.template.context_processors.media',
 >               'django.template.context_processors.static',
@@ -21,11 +22,17 @@
 >               'supporttools.context_processors.supportools_globals',
 >               'supporttools.context_processors.has_less_compiled'
 
-## Create DB:
->               python manage.py migrate
-
 ## Add:
 >               MEDIA_URL = '/media/'
 >               MEDIA_ROOT = 'media/'
 >               STATIC_URL = '/static/'
 >               STATIC_ROOT = 'static/'
+
+## urls.py
+>               url(r'^support', include('userservice.urls')),
+>               url(r'^restclients', include('restclients.urls')),
+>               url(r'^logging', include('django_client_logger.urls')),
+>               url(r'^', include('myuw.urls')),
+
+## Create DB:
+>               python manage.py migrate

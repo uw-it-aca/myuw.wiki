@@ -11,7 +11,7 @@ Use the [original installation instructions](https://github.com/uw-it-aca/myuw/w
 >            'django_client_logger',
 >            'myuw',
 
-### Change MIDDLEWARE to MIDDLEWARE_CLASSES and add in MIDDLEWARE_CLASSES:
+### Change MIDDLEWARE to MIDDLEWARE_CLASSES, and add in MIDDLEWARE_CLASSES:
 >            'django_mobileesp.middleware.UserAgentDetectionMiddleware',
 >            'userservice.user.UserServiceMiddleware',
 

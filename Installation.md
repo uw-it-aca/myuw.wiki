@@ -44,29 +44,35 @@ Step-by-step
 
     Modify at least the following settings in project/settings.py:
         INSTALLED_APPS
-        (add: 'south', 'compressor', 'restclients', 'templatetag_handlebars', 'myuw', 'userservice', 'django_client_logger', 'supporttools')
+        (add: 'compressor', 'restclients', 'django_mobileesp', 'templatetag_handlebars', 'myuw', 'userservice', 'django_client_logger', 'supporttools')
 
-        Add to your MIDDLEWARE_CLASSES:
+
+        You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 
             'userservice.user.UserServiceMiddleware',
+            'django_mobileesp.middleware.UserAgentDetectionMiddleware',
 
 
-        Add to TEMPLATE_CONTEXT_PROCESSORS (may not exist in current django versions, so entire list):
+        In TEMPLATES:
+            'OPTIONS': {                                                            
+              'context_processors': [                                             
+                  'django.template.context_processors.debug',                     
+                  'django.template.context_processors.request',                   
+                  'django.contrib.auth.context_processors.auth',                  
+                  'django.contrib.messages.context_processors.messages',          
+                  'myuw.context_processors.has_less_compiled'
 
-            TEMPLATE_CONTEXT_PROCESSORS = (
-            'django.contrib.auth.context_processors.auth',
-            'django.core.context_processors.debug',
-            'django.core.context_processors.i18n',
-            'django.core.context_processors.media',
-            'django.core.context_processors.static',
-            'django.core.context_processors.tz',
-            'django.contrib.messages.context_processors.messages',
-            'django.core.context_processors.request',
-            'myuw.context_processors.has_less_compiled'
-            )
+              ],                                                                  
+          },     
+           
         Add: 
            AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
            USERSERVICE_ADMIN_GROUP = 'g'
+
+           MEDIA_URL = '/media/'
+           MEDIA_ROOT = 'media/'
+           STATIC_URL = '/static/'
+           STATIC_ROOT = 'static/'
 
         Change TIME_ZONE to 'America/Los_Angeles'
     
@@ -78,8 +84,6 @@ Map urls to the myuw_mobile app by adding the following to urlpatterns in projec
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
 
-
-    $ python manage.py syncdb
     $ python manage.py migrate
 
     You should now be able to run your development server:

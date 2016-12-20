@@ -1,4 +1,4 @@
-Use the [original installation instructions](https://github.com/uw-it-aca/myuw/wiki/Installation) with the following changes: 
+If you have an installation that's older than about October 2016, use this guide to update to your build.  If you are making a new build, you can ignore this page. 
 
 ## settings.py
 ### Add the following in the INSTALLED_APPS:

@@ -50,6 +50,7 @@ Step-by-step
 
         You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 
+            'django.contrib.auth.middleware.RemoteUserMiddleware',  
             'userservice.user.UserServiceMiddleware',
             'django_mobileesp.middleware.UserAgentDetectionMiddleware',
 

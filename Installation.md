@@ -1,3 +1,4 @@
+These directions will get you started with the Django development server, running MyUW as javerage.
 
 Prerequisites
 
@@ -52,6 +53,9 @@ Step-by-step
             'userservice.user.UserServiceMiddleware',
             'django_mobileesp.middleware.UserAgentDetectionMiddleware',
 
+        Below that add:
+
+            AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
         In TEMPLATES:
             'OPTIONS': {                                                            
@@ -88,5 +92,6 @@ Map urls to the myuw_mobile app by adding the following to urlpatterns in projec
 
     You should now be able to run your development server:
 
-    $ python manage.py runserver 0.0.0.0:<your port>
+    $ REMOTE_USER=javerage python manage.py runserver 0.0.0.0:<your port>
+
 

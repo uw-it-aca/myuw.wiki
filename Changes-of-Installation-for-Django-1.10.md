@@ -30,11 +30,16 @@ If you have an installation that's older than about October 2016, use this guide
 >               STATIC_URL = '/static/'
 >               STATIC_ROOT = 'static/'
 
-## urls.py
+## project/urls.py
+> from django.conf.urls import include, url
+>
+>
+> urlpatterns = [
 >               url(r'^support', include('userservice.urls')),
 >               url(r'^restclients', include('restclients.urls')),
 >               url(r'^logging', include('django_client_logger.urls')),
 >               url(r'^', include('myuw.urls')),
+> ]
 
 ## Create DB:
 >               python manage.py migrate

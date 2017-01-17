@@ -81,6 +81,10 @@ Step-by-step
 
         Change TIME_ZONE to 'America/Los_Angeles'
     
+    In addition, certain functionality may be disabled by default.  Too enable, add or modify:
+
+        MYUW_ENABLED_FEATURES = ['feature_name_one', 'feature_name_two']
+
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
 

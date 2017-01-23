@@ -83,7 +83,8 @@ Step-by-step
     
     In addition, certain functionality may be disabled by default.  Too enable, add or modify:
 
-        MYUW_ENABLED_FEATURES = ['feature_name_one', 'feature_name_two']
+        MYUW_ENABLED_FEATURES = []
+        To enable teaching pagem add 'instructor_schedule' in the list.
 
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 

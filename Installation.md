@@ -86,6 +86,10 @@ Step-by-step
         MYUW_ENABLED_FEATURES = []
         To enable teaching pagem add 'instructor_schedule' in the list.
 
+Add include to your imports in project/urls.py:
+
+    from django.conf.urls import url, include
+
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
 

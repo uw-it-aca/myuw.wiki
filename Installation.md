@@ -84,7 +84,8 @@ Step-by-step
     In addition, certain functionality may be disabled by default.  Too enable, add or modify:
 
         MYUW_ENABLED_FEATURES = []
-        To enable teaching pagem add 'instructor_schedule' in the list.
+        To enable teaching page add 'instructor_schedule' in the list.
+        To enable instructor textbooks add 'instructor_textbooks' to this list.
 
 Add include to your imports in project/urls.py:
 

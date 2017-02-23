@@ -53,6 +53,7 @@ Step-by-step
             'django.contrib.auth.middleware.RemoteUserMiddleware',  
             'userservice.user.UserServiceMiddleware',
             'django_mobileesp.middleware.UserAgentDetectionMiddleware',
+            'restclients.middleware.EnableServiceDegradationMiddleware',
 
         Below that add:
 

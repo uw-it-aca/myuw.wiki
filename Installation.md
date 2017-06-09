@@ -105,6 +105,10 @@ Step-by-step
         To enable teaching page add 'instructor_schedule' in the list.
         To enable instructor textbooks add 'instructor_textbooks' to this list.
 
+    If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on ipe.cac, it should be this:
+
+        ALLOWED_HOSTS = ['ipe.cac.washington.edu']
+
 Add include to your imports in project/urls.py:
 
     from django.conf.urls import url, include

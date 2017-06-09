@@ -45,7 +45,9 @@ Step-by-step
 
     Modify at least the following settings in project/settings.py:
         INSTALLED_APPS
-        (add: 'compressor', 'restclients', 'django_mobileesp', 'templatetag_handlebars', 'myuw', 'userservice', 'django_client_logger', 'supporttools')
+        (add: 'compressor', 'restclients', 'django_mobileesp', 
+              'templatetag_handlebars', 'myuw', 'userservice',
+              'django_client_logger', 'supporttools')
 
 
         You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:

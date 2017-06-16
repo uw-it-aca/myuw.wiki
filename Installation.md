@@ -96,6 +96,8 @@ Step-by-step
            MEDIA_ROOT = 'media/'
            STATIC_URL = '/static/'
            STATIC_ROOT = 'static/'
+           MYUW_ADMIN_GROUP = []
+           RESTCLIENTS_ADMIN_GROUP = []
 
         Change TIME_ZONE to 'America/Los_Angeles'
     

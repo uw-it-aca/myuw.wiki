@@ -45,7 +45,7 @@ Step-by-step
 
     Modify at least the following settings in project/settings.py:
         INSTALLED_APPS
-        (add: 'compressor', 'restclients', 'django_mobileesp', 
+        (add: 'compressor', 'rc_django', 'django_mobileesp', 
               'templatetag_handlebars', 'myuw', 'userservice',
               'django_client_logger', 'supporttools')
 
@@ -55,7 +55,7 @@ Step-by-step
             'django.contrib.auth.middleware.RemoteUserMiddleware',  
             'userservice.user.UserServiceMiddleware',
             'django_mobileesp.middleware.UserAgentDetectionMiddleware',
-            'restclients.middleware.EnableServiceDegradationMiddleware',
+            'rc_django.middleware.EnableServiceDegradationMiddleware',
 
        The full list should look something like:
     MIDDLEWARE_CLASSES = [                                                      
@@ -69,7 +69,7 @@ Step-by-step
         'django.contrib.auth.middleware.RemoteUserMiddleware',                  
         'django_mobileesp.middleware.UserAgentDetectionMiddleware',            
         'userservice.user.UserServiceMiddleware',                               
-        'restclients.middleware.EnableServiceDegradationMiddleware',            
+        'rc_django.middleware.EnableServiceDegradationMiddleware',            
     ]    
 
         Below that add:
@@ -119,7 +119,6 @@ Map urls to the myuw_mobile app by adding the following to urlpatterns in projec
 
 
     url(r'^support', include('userservice.urls')),
-    url(r'^restclients', include('restclients.urls')),
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
 

@@ -3,5 +3,3 @@
 3. remove restclients from urls.py
 4. Run 'pip uninstall uw-restclients'
 
-You would need to uninstall the old restclients.  
-Or rebuild your virtualenv.

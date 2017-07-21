@@ -47,12 +47,21 @@ Create a django project in the myuw dir:
 
 That '.' at the end is important!
 
-    Modify at least the following settings in project/settings.py:
-        INSTALLED_APPS
+Modify at least the following settings in project/settings.py:
+
+For INSTALLED_APPS, add: 
         (add: 'compressor', 'rc_django', 'django_mobileesp', 
               'templatetag_handlebars', 'myuw', 'userservice',
               'django_client_logger', 'supporttools')
 
+        'compressor',
+        'rc_django',
+        'django_mobileesp',
+        'templatetag_handlebars',
+        'myuw',
+        'userservice',
+        'django_client_logger',
+        'supporttools',
 
         You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 

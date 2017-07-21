@@ -5,7 +5,6 @@ If your tests fail with:
         self.assertEquals(resp.status_code, 200)
    AssertionError: 543 != 200
 
-Add:
-    MAILMAN_COURSEREQUEST_RECIPIENT = ""
+Add this to your settings.py: 
 
-to your settings.py
+    MAILMAN_COURSEREQUEST_RECIPIENT = ""

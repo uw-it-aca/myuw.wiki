@@ -100,20 +100,21 @@ The full list should look something like:
           },     
            
         Add: 
-           AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
-           USERSERVICE_ADMIN_GROUP = 'g'
 
-           MEDIA_URL = '/media/'
-           MEDIA_ROOT = 'media/'
-           STATIC_URL = '/static/'
-           STATIC_ROOT = 'static/'
-           MYUW_ADMIN_GROUP = []
-           RESTCLIENTS_ADMIN_GROUP = []
-           MAILMAN_COURSEREQUEST_RECIPIENT = ""
+    AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
+    USERSERVICE_ADMIN_GROUP = 'g'
 
-        Change TIME_ZONE to 'America/Los_Angeles'
+    MEDIA_URL = '/media/'
+    MEDIA_ROOT = 'media/'
+    STATIC_URL = '/static/'
+    STATIC_ROOT = 'static/'
+    MYUW_ADMIN_GROUP = []
+    RESTCLIENTS_ADMIN_GROUP = []
+    MAILMAN_COURSEREQUEST_RECIPIENT = ""
+
+Change TIME_ZONE to 'America/Los_Angeles'
     
-    In addition, certain functionality may be disabled by default.  Too enable, add or modify:
+In addition, certain functionality may be disabled by default.  Too enable, add or modify:
 
      MYUW_ENABLED_FEATURES = []
 

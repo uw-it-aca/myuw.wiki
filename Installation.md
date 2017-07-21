@@ -98,6 +98,7 @@ Step-by-step
            STATIC_ROOT = 'static/'
            MYUW_ADMIN_GROUP = []
            RESTCLIENTS_ADMIN_GROUP = []
+           MAILMAN_COURSEREQUEST_RECIPIENT = ""
 
         Change TIME_ZONE to 'America/Los_Angeles'
     

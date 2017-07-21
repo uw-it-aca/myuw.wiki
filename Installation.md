@@ -108,13 +108,14 @@ That '.' at the end is important!
     
     In addition, certain functionality may be disabled by default.  Too enable, add or modify:
 
-        MYUW_ENABLED_FEATURES = []
-        To enable teaching page add 'instructor_schedule' in the list.
-        To enable instructor textbooks add 'instructor_textbooks' to this list.
+     MYUW_ENABLED_FEATURES = []
 
-    If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on ipe.cac, it should be this:
+To enable teaching page add 'instructor_schedule' in the list.
+To enable instructor textbooks add 'instructor_textbooks' to this list.
 
-        ALLOWED_HOSTS = ['ipe.cac.washington.edu']
+If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on ipe.cac, it should be this:
+
+    ALLOWED_HOSTS = ['ipe.cac.washington.edu']
 
 Add include to your imports in project/urls.py:
 
@@ -122,15 +123,16 @@ Add include to your imports in project/urls.py:
 
 Map urls to the myuw_mobile app by adding the following to urlpatterns in project/urls.py:
 
-
     url(r'^support', include('userservice.urls')),
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
 
-    $ python manage.py migrate
+Migrate your database:
 
-    You should now be able to run your development server:
+    python manage.py migrate
 
-    $ REMOTE_USER=javerage python manage.py runserver 0.0.0.0:<your port>
+You should now be able to run your development server:
+
+    REMOTE_USER=javerage python manage.py runserver 0.0.0.0:<your port>
 
 

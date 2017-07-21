@@ -62,10 +62,10 @@ For INSTALLED_APPS, add:
 
 You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 
-    'django.contrib.auth.middleware.RemoteUserMiddleware',  
-    'userservice.user.UserServiceMiddleware',
-    'django_mobileesp.middleware.UserAgentDetectionMiddleware',
-    'rc_django.middleware.EnableServiceDegradationMiddleware',
+        'django.contrib.auth.middleware.RemoteUserMiddleware',  
+        'userservice.user.UserServiceMiddleware',
+        'django_mobileesp.middleware.UserAgentDetectionMiddleware',
+        'rc_django.middleware.EnableServiceDegradationMiddleware',
 
 The full list should look something like:
 
@@ -83,23 +83,24 @@ The full list should look something like:
         'rc_django.middleware.EnableServiceDegradationMiddleware',            
     ]    
 
-        Below that add:
+Below that add:
 
-            AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
+AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
-        In TEMPLATES:
-            'OPTIONS': {                                                            
-              'context_processors': [                                             
-                  'django.template.context_processors.debug',                     
-                  'django.template.context_processors.request',                   
-                  'django.contrib.auth.context_processors.auth',                  
-                  'django.contrib.messages.context_processors.messages',          
-                  'myuw.context_processors.has_less_compiled'
+In TEMPLATES:
 
-              ],                                                                  
-          },     
+        'OPTIONS': {                                                            
+            'context_processors': [                                             
+                'django.template.context_processors.debug',                     
+                'django.template.context_processors.request',                   
+                'django.contrib.auth.context_processors.auth',                  
+                'django.contrib.messages.context_processors.messages',          
+                'myuw.context_processors.has_less_compiled'
+
+            ],                                                                  
+        },     
            
-        Add: 
+Add: 
 
     AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
     USERSERVICE_ADMIN_GROUP = 'g'

@@ -62,10 +62,10 @@ For INSTALLED_APPS, add:
 
 You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 
-            'django.contrib.auth.middleware.RemoteUserMiddleware',  
-            'userservice.user.UserServiceMiddleware',
-            'django_mobileesp.middleware.UserAgentDetectionMiddleware',
-            'rc_django.middleware.EnableServiceDegradationMiddleware',
+    'django.contrib.auth.middleware.RemoteUserMiddleware',  
+    'userservice.user.UserServiceMiddleware',
+    'django_mobileesp.middleware.UserAgentDetectionMiddleware',
+    'rc_django.middleware.EnableServiceDegradationMiddleware',
 
 The full list should look something like:
 

@@ -22,6 +22,7 @@ Checkout the master of the myuw project:
 
     $ git clone git@github.com:uw-it-aca/myuw.git 
 OR
+
     $ git clone https://github.com/uw-it-aca/myuw.git
 
 Turn myuw into a virtualenv:

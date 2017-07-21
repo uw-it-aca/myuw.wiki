@@ -10,24 +10,25 @@ Step-by-step
 
 If you don't have it already, install virtualenv:
 
-    $ pip install virtualenv
+    pip install virtualenv
 
 if you don't have pip, you may be able to:
 
-    $ easy_install virtualenv
+    easy_install virtualenv
 
      
 
 Checkout the master of the myuw project:
 
-    $ git clone git@github.com:uw-it-aca/myuw.git 
+    git clone https://github.com/uw-it-aca/myuw.git 
+
 OR
 
-    $ git clone https://github.com/uw-it-aca/myuw.git
+    git clone git@github.com:uw-it-aca/myuw.git
 
 Turn myuw into a virtualenv:
 
-    $ virtualenv  myuw   
+    virtualenv  myuw   
 
 Activate your virtualenv:
 
@@ -36,13 +37,13 @@ Activate your virtualenv:
 
 Install required Python packages with pip:
 
-    $ pip install -r requirements.txt
+    pip install -r requirements.txt
 
 If you receive errors with the above, ensure you have lib32z1-dev, libxslt1-dev, libxml2-dev, and python-dev installed. 
 
 Create a django project in the myuw dir:
 
-    $ django-admin.py startproject project .
+    django-admin.py startproject project .
 
 That '.' at the end is important!
 

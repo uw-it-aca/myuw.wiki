@@ -50,9 +50,6 @@ That '.' at the end is important!
 Modify at least the following settings in project/settings.py:
 
 For INSTALLED_APPS, add: 
-        (add: 'compressor', 'rc_django', 'django_mobileesp', 
-              'templatetag_handlebars', 'myuw', 'userservice',
-              'django_client_logger', 'supporttools')
 
         'compressor',
         'rc_django',
@@ -63,14 +60,15 @@ For INSTALLED_APPS, add:
         'django_client_logger',
         'supporttools',
 
-        You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
+You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 
             'django.contrib.auth.middleware.RemoteUserMiddleware',  
             'userservice.user.UserServiceMiddleware',
             'django_mobileesp.middleware.UserAgentDetectionMiddleware',
             'rc_django.middleware.EnableServiceDegradationMiddleware',
 
-       The full list should look something like:
+The full list should look something like:
+
     MIDDLEWARE_CLASSES = [                                                      
         'django.middleware.security.SecurityMiddleware',                        
         'django.contrib.sessions.middleware.SessionMiddleware',                 

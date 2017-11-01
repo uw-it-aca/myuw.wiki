@@ -86,7 +86,7 @@ The full list should look something like:
 
 Below that add:
 
-AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
+    AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
 In TEMPLATES:
 

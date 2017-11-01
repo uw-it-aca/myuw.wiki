@@ -59,6 +59,7 @@ For INSTALLED_APPS, add:
         'userservice',
         'django_client_logger',
         'supporttools',
+        'blti',
 
 You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 

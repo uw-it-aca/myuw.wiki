@@ -95,9 +95,7 @@ In TEMPLATES:
                 'django.template.context_processors.debug',                     
                 'django.template.context_processors.request',                   
                 'django.contrib.auth.context_processors.auth',                  
-                'django.contrib.messages.context_processors.messages',          
-                'myuw.context_processors.has_less_compiled'
-
+                'django.contrib.messages.context_processors.messages'
             ],                                                                  
         },     
            

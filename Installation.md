@@ -35,6 +35,10 @@ Activate your virtualenv:
     cd myuw
     source bin/activate
 
+Upgrade your setuptools:
+
+    pip install setuptools --upgrade
+
 Install required Python packages with pip:
 
     pip install -r requirements.txt
@@ -121,9 +125,9 @@ In addition, certain functionality may be disabled by default.  Too enable, add 
 To enable teaching page add 'instructor_schedule' in the list.
 To enable instructor textbooks add 'instructor_textbooks' to this list.
 
-If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on ipe.cac, it should be this:
+If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on axd3, it should be this:
 
-    ALLOWED_HOSTS = ['ipe.cac.washington.edu']
+    ALLOWED_HOSTS = ['axd3.s.uw.edu']
 
 Add include to your imports in project/urls.py:
 

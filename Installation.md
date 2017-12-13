@@ -130,7 +130,7 @@ Migrate your database:
 
     python manage.py migrate
 
-You should now be able to run your development server:
+You should now be able to run your development server (on AXD3, use 8000-10000):
 
     REMOTE_USER=javerage python manage.py runserver 0.0.0.0:<your port>
 

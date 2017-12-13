@@ -92,19 +92,6 @@ Below that add:
 
     AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
-In TEMPLATES:
-
-        'OPTIONS': {                                                            
-            'context_processors': [                                             
-                'django.template.context_processors.debug',                     
-                'django.template.context_processors.request',                   
-                'django.contrib.auth.context_processors.auth',                  
-                'django.contrib.messages.context_processors.messages'
-            ],                                                                  
-        },     
-           
-Add: 
-
     AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
     USERSERVICE_ADMIN_GROUP = 'g'
 

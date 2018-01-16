@@ -93,7 +93,7 @@ Below that add:
     AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
     AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
-    USERSERVICE_ADMIN_GROUP = 'g'
+    USERSERVICE_ADMIN_GROUP = 'u_g'
 
     MEDIA_URL = '/media/'
     MEDIA_ROOT = 'media/'

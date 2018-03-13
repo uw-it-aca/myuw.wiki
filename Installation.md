@@ -64,6 +64,7 @@ For INSTALLED_APPS, add:
         'django_client_logger',
         'supporttools',
         'blti',
+        'hx_toolkit'
 
 You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 

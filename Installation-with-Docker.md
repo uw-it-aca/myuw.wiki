@@ -1,6 +1,6 @@
 First, install Docker:
 
-[Windows](https://docs.docker.com/docker-for-windows/install/), [Mac](https://docs.docker.com/docker-for-mac/install/), [https://docs.docker.com/install/linux/docker-ce/ubuntu/](Ubuntu)
+[Windows](https://docs.docker.com/docker-for-windows/install/), [Mac](https://docs.docker.com/docker-for-mac/install/), [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
 Other:
 https://docs.docker.com/install/

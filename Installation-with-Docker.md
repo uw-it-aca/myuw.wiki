@@ -2,7 +2,7 @@ First, install Docker:
 
 [Windows](https://docs.docker.com/docker-for-windows/install/), [Mac](https://docs.docker.com/docker-for-mac/install/), [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [Other](https://docs.docker.com/install/)
 
-If you're on Mac, you will need to run Docker.
+If you're on a Mac, you will need to run Docker.
 
 Navigate to the directory that you want your MyUW installation to reside within and run the following commands:
 

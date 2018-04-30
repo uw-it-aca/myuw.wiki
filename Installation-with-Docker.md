@@ -8,7 +8,7 @@ If you're using Ubuntu, you'll need to be root.
 
 If you're reinstalling with the same directory that previously had a docker build, you'll need to delete your project/ folder. Be sure to `git stash` any changes that you want to keep ahead of time that aren't committed. 
 
-Navigate to the directory that you want your MyUW installation to reside within and run the following commands:
+Navigate to the directory that you want your MyUW installation to reside within in terminal and run the following commands:
 
     git clone https://github.com/uw-it-aca/myuw
     git checkout docker

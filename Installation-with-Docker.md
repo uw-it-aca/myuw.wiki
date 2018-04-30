@@ -18,5 +18,7 @@ Navigate to the directory that you want your MyUW installation to reside within 
 TODO:
 
 Get a windows commandline equivalent of the bash script working.
+
 Determine what to do with an existing project/ folder (rename old files? delete old files?).
+
 Add a postgres database, memcached instance and multi-node app hosts and investigate performance hit.

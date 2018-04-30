@@ -13,3 +13,10 @@ Navigate to the directory that you want your MyUW installation to reside within 
     git clone https://github.com/uw-it-aca/myuw
     git checkout docker
     docker build -t myuw_web:latest . && id=$(docker create myuw_web) && docker cp $id:/app/project/ . && docker rm -v $id && docker-compose up
+
+
+TODO:
+
+Get a windows commandline equivalent of the bash script working.
+Determine what to do with an existing project/ folder (rename old files? delete old files?).
+Add a postgres database, memcached instance and multi-node app hosts and investigate performance hit.

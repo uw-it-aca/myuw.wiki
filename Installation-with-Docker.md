@@ -12,7 +12,4 @@ If you're reinstalling with the same directory that previously had a docker buil
 
 Navigate to the directory that you want your MyUW installation to reside within in terminal and run the following commands:
 
-    git clone https://github.com/uw-it-aca/myuw
-    cd myuw
-    git checkout docker
     docker build -t myuw_web:latest . && docker-compose up

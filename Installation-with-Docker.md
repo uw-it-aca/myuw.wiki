@@ -16,9 +16,3 @@ Navigate to the directory that you want your MyUW installation to reside within 
     cd myuw
     git checkout docker
     docker build -t myuw_web:latest . && docker-compose up
-
-# Troubleshooting
-
-Try deleting your database:
-
-    docker volume rm myuw-db-datavolume

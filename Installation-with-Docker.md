@@ -19,3 +19,9 @@ Navigate to the directory that you want your MyUW installation to reside within 
 And then:
 
     docker build -t myuw_web:latest . && docker-compose up
+
+If you're on Ubuntu, you may need to do the following:
+
+    sudo chown -R USERNAME:GROUP .
+
+Replace USERNAME with your username and GROUP with your group.

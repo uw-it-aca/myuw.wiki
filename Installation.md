@@ -93,15 +93,14 @@ Below that add:
 
     AUTHENTICATION_BACKENDS = ( 'django.contrib.auth.backends.RemoteUserBackend', )
 
-    AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.all_ok.AllOK'
-    USERSERVICE_ADMIN_GROUP = 'u_g'
+    USERSERVICE_VALIDATION_MODULE = "myuw.authorization.validate_netid"
+    USERSERVICE_OVERRIDE_AUTH_MODULE = "myuw.authorization.can_override_user"
+    RESTCLIENTS_ADMIN_AUTH_MODULE = "myuw.authorization.can_proxy_restclient"
 
     MEDIA_URL = '/media/'
     MEDIA_ROOT = 'media/'
     STATIC_URL = '/static/'
     STATIC_ROOT = 'static/'
-    MYUW_ADMIN_GROUP = []
-    RESTCLIENTS_ADMIN_GROUP = []
     MAILMAN_COURSEREQUEST_RECIPIENT = ""
 
 Change TIME_ZONE to 'America/Los_Angeles'

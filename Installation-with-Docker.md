@@ -15,4 +15,6 @@ Navigate to the directory that you want your MyUW installation to reside within 
     git clone https://github.com/uw-it-aca/myuw   
     cd myuw
     git checkout develop
+
+And then:
     docker build -t myuw_web:latest . && docker-compose up

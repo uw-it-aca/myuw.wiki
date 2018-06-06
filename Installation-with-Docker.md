@@ -10,6 +10,10 @@ If you're on Windows, you'll need to run `bash` and make sure Docker is in your 
 
 If you're reinstalling with the same directory that previously had a docker build, you'll need to delete your project/ folder. Be sure to `git stash` any changes that you want to keep ahead of time that aren't committed. 
 
+If you've already installed MyUW using docker and your build is broken, run this:
+
+    docker system prune -a
+
 Navigate to the directory that you want your MyUW installation to reside within in terminal and run the following commands:
 
     git clone https://github.com/uw-it-aca/myuw   

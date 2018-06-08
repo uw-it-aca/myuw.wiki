@@ -103,6 +103,8 @@ Below that add:
     STATIC_ROOT = 'static/'
     MAILMAN_COURSEREQUEST_RECIPIENT = ""
 
+
+
 Change TIME_ZONE to 'America/Los_Angeles'
     
 In addition, certain functionality may be disabled by default.  Too enable, add or modify:

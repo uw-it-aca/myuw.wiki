@@ -116,7 +116,7 @@ If you're not running your dev server on your local computer, you'll need to upd
 
     ALLOWED_HOSTS = ['axd3.s.uw.edu']
 
-MYUW_DISABLE_ACTIONS_WHEN_OVERRIDE  = True or False
+    MYUW_DISABLE_ACTIONS_WHEN_OVERRIDE  = True or False
 
 Add include to your imports in project/urls.py:
 

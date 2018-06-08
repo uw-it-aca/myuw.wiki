@@ -96,6 +96,7 @@ Below that add:
     USERSERVICE_VALIDATION_MODULE = "myuw.authorization.validate_netid"
     USERSERVICE_OVERRIDE_AUTH_MODULE = "myuw.authorization.can_override_user"
     RESTCLIENTS_ADMIN_AUTH_MODULE = "myuw.authorization.can_proxy_restclient"
+    MYUW_DISABLE_ACTIONS_WHEN_OVERRIDE  = True or False
 
     MEDIA_URL = '/media/'
     MEDIA_ROOT = 'media/'
@@ -117,16 +118,6 @@ To enable instructor textbooks add 'instructor_textbooks' to this list.
 If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on axd3, it should be this:
 
     ALLOWED_HOSTS = ['axd3.s.uw.edu']
-
-To change override action:
-
-    MYUW_DISABLE_ACTIONS_WHEN_OVERRIDE  = True or False
-
-Support tool settings:
-
-    USERSERVICE_VALIDATION_MODULE = "myuw.authorization.validate_netid"
-    USERSERVICE_OVERRIDE_AUTH_MODULE = "myuw.authorization.can_override_user"
-    RESTCLIENTS_ADMIN_AUTH_MODULE = "myuw.authorization.can_proxy_restclient"
 
 
 Add include to your imports in project/urls.py:

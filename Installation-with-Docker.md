@@ -18,7 +18,7 @@ Navigate to the directory that you want your MyUW installation to reside within 
 
 Check out the branch you want, and then:
 
-    docker-compose down -v && docker build -t myuw_web:latest . && docker-compose up
+    docker-compose down -v && docker-compose rm -v && docker build -t myuw_web:latest . && docker-compose up
 
 If that doesn't work, try clearing your system cache:
 

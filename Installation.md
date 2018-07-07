@@ -118,10 +118,13 @@ To use Saml authentication, add
          'uwnetid': ['javerage'],
          'affiliations': ['student', 'member', 'alum', 'staff', 'employee'],
          'eppn': ['javerage@washington.edu'],
-         'scopedAffiliations': ['student@washington.edu', 'member@washington.edu'],
-         'isMemberOf': ['u_test_group', 'u_test_another_group',
-                       'u_astratest_myuw_test-support-admin'],
-     }
+         'scopedAffiliations': [
+              'student@washington.edu',
+              'member@washington.edu'],
+         'isMemberOf': [
+              'u_test_group', 'u_test_another_group',
+              'u_astratest_myuw_test-support-admin'],
+         }
 
      from django.core.urlresolvers import reverse_lazy
      LOGIN_URL = reverse_lazy('saml_login')

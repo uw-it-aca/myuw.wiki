@@ -104,8 +104,6 @@ Below that add:
     STATIC_ROOT = 'static/'
     MAILMAN_COURSEREQUEST_RECIPIENT = ""
 
-
-
 Change TIME_ZONE to 'America/Los_Angeles'
     
 In addition, certain functionality may be disabled by default.  Too enable, add or modify:
@@ -114,6 +112,21 @@ In addition, certain functionality may be disabled by default.  Too enable, add 
 
 To enable teaching page add 'instructor_schedule' in the list.
 To enable instructor textbooks add 'instructor_textbooks' to this list.
+
+To use Saml authentication, add
+     MOCK_SAML_ATTRIBUTES = {
+         'uwnetid': ['javerage'],
+         'affiliations': ['student', 'member', 'alum', 'staff', 'employee'],
+         'eppn': ['javerage@washington.edu'],
+         'scopedAffiliations': ['student@washington.edu', 'member@washington.edu'],
+         'isMemberOf': ['u_test_group', 'u_test_another_group',
+                       'u_astratest_myuw_test-support-admin'],
+     }
+
+     from django.core.urlresolvers import reverse_lazy
+     LOGIN_URL = reverse_lazy('saml_login')
+     LOGOUT_URL = reverse_lazy('saml_logout')
+
 
 If you're not running your dev server on your local computer, you'll need to update your ALLOWED_HOSTS setting.  If you're on axd3, it should be this:
 
@@ -129,6 +142,8 @@ Map urls to the myuw_mobile app by adding the following to urlpatterns in projec
     url(r'^support', include('userservice.urls')),
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
+    url(r'^saml/', include('uw_saml.urls')),
+    url(r'^logging', include('rc_django.urls')),
 
 Migrate your database:
 

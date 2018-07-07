@@ -142,8 +142,8 @@ Map urls to the myuw_mobile app by adding the following to urlpatterns in projec
     url(r'^support', include('userservice.urls')),
     url(r'^logging', include('django_client_logger.urls')),
     url(r'^', include('myuw.urls')),
-    url(r'^saml/', include('uw_saml.urls')),
     url(r'^logging', include('rc_django.urls')),
+    url(r'^saml/', include('uw_saml.urls')),
 
 Migrate your database:
 

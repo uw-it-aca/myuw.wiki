@@ -114,6 +114,7 @@ To enable teaching page add 'instructor_schedule' in the list.
 To enable instructor textbooks add 'instructor_textbooks' to this list.
 
 To use Saml authentication, add
+
      MOCK_SAML_ATTRIBUTES = {
          'uwnetid': ['javerage'],
          'affiliations': ['student', 'member', 'alum', 'staff', 'employee'],

@@ -1,5 +1,7 @@
 First, install Docker:
 
+**This will not work on AXD3 at present**
+
 [Windows](https://docs.docker.com/docker-for-windows/install/), [Mac](https://docs.docker.com/docker-for-mac/install/), [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [Other](https://docs.docker.com/install/)
 
 If you're on a Mac, you will need to run Docker.

@@ -5,18 +5,7 @@ Prerequisites
     A Python installation 3.6
     pip or easy_install
     git
-
-Step-by-step
-
-If you don't have it already, install virtualenv:
-
-    pip install virtualenv
-
-if you don't have pip, you may be able to:
-
-    easy_install virtualenv
-
-     
+    virtualenv3
 
 Checkout the master of the myuw project:
 
@@ -28,7 +17,7 @@ OR
 
 Turn myuw into a virtualenv:
 
-    virtualenv  myuw   
+    /usr/local/bin/virtualenv3  myuw   
 
 Activate your virtualenv:
 

@@ -41,7 +41,7 @@ Upgrade your setuptools:
 
 Install required Python packages with pip:
 
-    pip install -r requirements.txt
+    pip install -e .
 
 If you receive errors with the above, ensure you have lib32z1-dev, libxslt1-dev, libxml2-dev, libxmlsec1-dev, and python-dev installed. 
 

@@ -2,7 +2,7 @@ These directions will get you started with the Django development server, runnin
 
 Prerequisites
 
-    A Python installation 2.7
+    A Python installation 3.6
     pip or easy_install
     git
 

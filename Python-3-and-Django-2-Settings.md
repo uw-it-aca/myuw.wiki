@@ -19,11 +19,8 @@ ALLOWED_HOSTS = [
 ]
 
 REMOVE:
-DETECT_USER_AGENTS = {
+DETECT_USER_AGENTS = ...
 
-   'is_tablet' : agent.detectTierTablet,
-   'is_mobile': agent.detectMobileQuick,
-   }
-
+   
 
 

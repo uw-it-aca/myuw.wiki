@@ -1,3 +1,6 @@
+You need to make a fresh virtualenv with:
+    /usr/local/bin/virtualenv3
+
 INSTALLED_APPS = [
 
     ADD 'django_user_agents',

@@ -14,9 +14,7 @@ MIDDLEWARE = [
 
 ]
 
-ALLOWED_HOSTS = [
-
-]
+Replace () with [] in ALLOWED_HOSTS
 
 REMOVE:
 DETECT_USER_AGENTS = ...

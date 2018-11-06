@@ -32,7 +32,7 @@
     REMOVE: DETECT_USER_AGENTS = ...
 
 
-### Update urls.py
+### Update project/urls.py
 
 from django.urls import include, re_path
 

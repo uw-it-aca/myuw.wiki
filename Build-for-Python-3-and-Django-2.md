@@ -1,8 +1,8 @@
-## Get a python 3 virtual env: "/usr/local/bin/virtualenv3 ."
+### Get a python 3 virtual env: "/usr/local/bin/virtualenv3 ."
 
-## Create a new project directory: "django-admin.py startproject project ."
+### Create a new project directory: "django-admin.py startproject project ."
 
-## Update project/settings.py
+### Update project/settings.py
 
     INSTALLED_APPS = [
         (Add the following)
@@ -32,7 +32,7 @@
     REMOVE: DETECT_USER_AGENTS = ...
 
 
-## Update urls.py
+### Update urls.py
 
 from django.urls import include, re_path
 

@@ -20,7 +20,7 @@ Navigate to the directory that you want your MyUW installation to reside within 
 
 Check out the branch you want, and then:
 
-    docker build -t myuw_web:latest . && docker run myuw_web:latest -p 8080:80
+    docker build -t myuw_web:latest . && docker run -it -p 8000:8000 myuw_web:latest
 
 If that doesn't work, try clearing your system cache:
 

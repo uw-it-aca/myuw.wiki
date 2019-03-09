@@ -34,6 +34,7 @@ Replace USERNAME with your username and GROUP with your group.
  1. Set up your local myuw repository (ie, in ~/work/ directory):
 
        `git clone https://github.com/uw-it-aca/myuw`
+
        `cd myuw`
 
  2. Build a Docker image:

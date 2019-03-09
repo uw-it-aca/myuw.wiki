@@ -30,7 +30,7 @@ If you're on Ubuntu, you may need to do the following:
 Replace USERNAME with your username and GROUP with your group.
 
 
-## To run Docker build on AXD3:
+## To run your Docker build on AXD3:
  1. Set up your local myuw repository (ie, in ~/work/ directory):
 
        `git clone https://github.com/uw-it-aca/myuw`

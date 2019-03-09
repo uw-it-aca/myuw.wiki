@@ -45,7 +45,7 @@ Replace USERNAME with your username and GROUP with your group.
        
        `sudo docker run --network host -e PORT=<the-port-number-you-use-on-axd3> -v ~/work/myuw:/app/myuw/ -u myuw <your-docker-image-name>`
 
- To give your container a name, add the following in docker run command:
+    To give your container a name, add the following in docker run command:
 
        `--name <your-container-name>`
  

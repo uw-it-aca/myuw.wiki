@@ -1,7 +1,4 @@
-First, install Docker:
-
-**This will not work on AXD3 at present**
-
+First, install Docker (your workstation):
 [Windows](https://docs.docker.com/docker-for-windows/install/), [Mac](https://docs.docker.com/docker-for-mac/install/), [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [Other](https://docs.docker.com/install/)
 
 If you're on a Mac, you will need to run Docker.
@@ -31,3 +28,15 @@ If you're on Ubuntu, you may need to do the following:
     sudo chown -R USERNAME:GROUP .
 
 Replace USERNAME with your username and GROUP with your group.
+
+
+## To run Docker build on AXD3:
+    1. Set up your local myuw repository (ie, in ~/work/ directory):
+       git clone https://github.com/uw-it-aca/myuw
+       cd myuw
+    2. Build a Docker image:
+       sudo docker build --network host -t <your-docker-image-name> .
+    3. Run your personal build in a Docker container:
+       sudo docker run --network host -e PORT=<the-port-number-you-use-on-axd3> -v ~/work/myuw:/app/myuw/ -u myuw <your-docker-image-name> 
+       To give your container a name, include "--name <your-container-name>" in docker run command.
+    

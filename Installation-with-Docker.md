@@ -19,6 +19,7 @@ Check out the branch you want, and then:
 
      ~~docker build -t myuw_web:latest . && docker run -it -p 8000:8000 -e PORT=8000 -e REMOTE_USER=javerage -v `pwd`/myuw/:/app/myuw/ myuw_web:latest~~
 
+     docker-compose up 
      docker-compose up --build
 
 If you're running Docker on your local machine, you can visit your build at the following URL:

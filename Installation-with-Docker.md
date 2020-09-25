@@ -15,20 +15,22 @@ Navigate to the directory that you want your MyUW installation to reside within 
     cd myuw
 
 
-Check out the branch you want, and then:
+Check out the branch you want and build the docker container using:
 
-     ~~docker build -t myuw_web:latest . && docker run -it -p 8000:8000 -e PORT=8000 -e REMOTE_USER=javerage -v `pwd`/myuw/:/app/myuw/ myuw_web:latest~~
-
-     docker-compose up 
      docker-compose up --build
 
 If you're running Docker on your local machine, you can visit your build at the following URL:
 
     localhost:8000
 
-If that doesn't work, try clearing your system cache:
+To bring your server down:
+    
+    docker-compose down
+
+If that doesn't work, try clearing your system cache using 1 of the following commands:
 
     docker system prune -a
+    docker system prune --volumes
 
 If you're on Ubuntu, you may need to do the following:
 

@@ -1,4 +1,4 @@
-# Warning only available on `vue/cypress` waiting for a [PR](https://github.com/uw-it-aca/myuw/pull/2198).
+# Warning only available on `feature/vue` and its branches.
 
 Cypress is end to end testing framework that will allow myuw to test the various components with real mock data.
 

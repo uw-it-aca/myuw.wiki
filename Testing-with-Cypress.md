@@ -12,6 +12,10 @@ It will output screenshots of any errors/failing tests it encountered inside `/t
 
 If you want to rebuild the tests run `docker-compose -f travis-ci/docker-compose.yml build .`
 
+### Developing over SSH
+1. To view the video over SSH you can use VLC's sftp feature:
+   `vlc sftp://<user>@<server>/tmp/cypress/videos/<video name>`
+
 # With GUI (not recommended over SSH)
 
 Run the following inside **myuw project root**:

@@ -14,7 +14,7 @@ If you want to rebuild the tests run `docker-compose -f travis-ci/docker-compose
 
 ### Developing over SSH
 1. To view the video over SSH you can use VLC's sftp feature:
-   `vlc sftp://<user>@<server>/tmp/cypress/videos/<video name>`
+   `vlc sftp://<user>@<server>/tmp/myuw/cypress/videos/<video name>`
 
 # With GUI (not recommended over SSH)
 

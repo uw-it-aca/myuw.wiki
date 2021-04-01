@@ -47,4 +47,4 @@ Component testing should not use the vuex stores but instead should use a mocked
 2. Test all the methods / computed fields defined in the component.
 
 ### Testing rendered component
-TODO
+Mount the component using [@cypress/vue](https://www.npmjs.com/package/@cypress/vue) and then go through all user workflows.

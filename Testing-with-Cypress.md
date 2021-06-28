@@ -4,25 +4,20 @@ Cypress is end to end testing framework that will allow myuw to test the various
 
 # Headless
 
-Run in **myuw project root** `docker-compose -f travis-ci/docker-compose.yml run cypress`
+Run in **myuw project root** `docker-compose -f docker-compose.dev.yml run cypress`
+It will output a video of each test inside `cypress/videos`
 
-It will output a video of each test suite inside `/tmp/myuw/cypress/videos`
+You will need to rebuild the `cypress` test container if any of the following files are modified:
+1. package.json
+2. Docker.cypress
 
-It will output screenshots of any errors/failing tests it encountered inside `/tmp/myuw/cypress/screenshots`
-
-If you want to rebuild the tests run `docker-compose -f travis-ci/docker-compose.yml build .`
-
-### Developing over SSH
-1. To view the video over SSH you can use VLC's sftp feature:
-   `vlc sftp://<user>@<server>/tmp/myuw/cypress/videos/<video name>`
+You can do so with `docker-compose -f docker-compose.dev.yml build cypress`
 
 # With GUI (not recommended over SSH)
 
 Run the following inside **myuw project root**:
-1. `docker-compose up --build` (run the normal myuw dev container)
-2. `cd e2e`
 3. `npm install .`
-4. `node_modules/.bin/cypress open`
+4. `./node_modules/.bin/cypress open-ct`
 
 This will open the Cypress GUI and allow you to run the tests and see them running in a browser.
 

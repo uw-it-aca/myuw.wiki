@@ -16,8 +16,9 @@ You can do so with `docker-compose -f docker-compose.dev.yml build cypress`
 # With GUI (not recommended over SSH)
 
 Run the following inside **myuw project root**:
-3. `npm install .`
-4. `./node_modules/.bin/cypress open-ct`
+
+1. `npm install .`
+2. `./node_modules/.bin/cypress open-ct`
 
 This will open the Cypress GUI and allow you to run the tests and see them running in a browser.
 

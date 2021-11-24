@@ -2,7 +2,7 @@
 
 A Docker container is included in the project aimed at providing a test environment for testing the Django/Python code as well as the Javascript code.  The following commands can be used to run specific tests:
 
-    $ docker-compose -f docker-compose.dev.yml run docker-test
+    $ docker-compose -f docker-compose.dev.yml run django-test
     $ docker-compose -f docker-compose.dev.yml run jest
 
 You can also run Linting tests using the following:

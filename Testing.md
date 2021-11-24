@@ -12,7 +12,7 @@ You can also run Linting tests using the following:
 
 # Testing with Cypress
 
-Cypress is end to end testing framework that will allow myuw to test the various components with real mock data.
+Cypress is end to end testing framework that will allow you to test the various UI components with real mock data.
 
 ## Headless
 

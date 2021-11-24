@@ -1,9 +1,14 @@
-# Testing with node
+# Testing with Docker/Node
 
+A Docker container is included in the project aimed at providing a test environment for testing the Django/Python code as well as the Javascript code.  The following commands can be used to run specific tests:
+
+`docker-compose -f docker-compose.dev.yml run docker-test`
 `docker-compose -f docker-compose.dev.yml run jest`
 
-other things
-django-test|eslint-fix|eslint|jest
+You can also run Linting tests using the following:
+
+`docker-compose -f docker-compose.dev.yml run eslint-fix`
+`docker-compose -f docker-compose.dev.yml run eslint`
 
 # Testing with Cypress
 

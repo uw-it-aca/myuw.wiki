@@ -1,8 +1,12 @@
-# Warning only available on `feature/vue` and its branches.
+# Testing with node
+
+`docker-compose -f docker-compose.dev.yml run jest`
+
+# Testing with Cypress
 
 Cypress is end to end testing framework that will allow myuw to test the various components with real mock data.
 
-# Headless
+## Headless
 
 Run in **myuw project root** `docker-compose -f docker-compose.dev.yml run cypress`
 It will output a video of each test inside `cypress/videos`
@@ -13,7 +17,7 @@ You will need to rebuild the `cypress` test container if any of the following fi
 
 You can do so with `docker-compose -f docker-compose.dev.yml build cypress`
 
-# With GUI (not recommended over SSH)
+## With GUI (not recommended over SSH)
 
 Run the following inside **myuw project root**:
 

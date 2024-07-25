@@ -20,7 +20,7 @@ Check out the branch you want:
 
 Build the docker container using:
 
-    docker-compose up --build
+    docker compose up --build
 
 If you're running Docker on your local machine, you can visit your build at the following URL:
 
